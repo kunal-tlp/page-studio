@@ -1,0 +1,42 @@
+{
+  "pageId": "1",
+  "slug": "demo-page",
+  "title": "Demo Page",
+  "sections": [
+    {
+      "id": "5cb34dd7-b4db-49e4-9765-edd0e9460a90",
+      "type": "hero",
+      "props": {
+        "headline": "New Hero",
+        "subheadline": "Subtitle goes here",
+        "ctaText": "Click Me",
+        "ctaUrl": "#"
+      }
+    },
+    {
+      "id": "9b4fe85d-fc87-4ca7-a6e8-fdf04a1542e9",
+      "type": "featureGrid",
+      "props": {
+        "title": "Features",
+        "features": []
+      }
+    },
+    {
+      "id": "64937d7c-db56-4da1-87e5-f46f09757a4e",
+      "type": "testimonial",
+      "props": {
+        "quote": "This is great!",
+        "authorArg": "John Doe"
+      }
+    },
+    {
+      "id": "380f84bd-9993-440d-9619-a5598a5a579d",
+      "type": "cta",
+      "props": {
+        "heading": "Call to Actionsdsdsdsd",
+        "primaryCtaText": "Sign Upcxxcxcxcxc",
+        "primaryCtaUrl": "https://www.google.com/"
+      }
+    }
+  ]
+}

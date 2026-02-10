@@ -1,0 +1,63 @@
+{
+  "pageId": "1",
+  "slug": "demo-page",
+  "title": "Demo Page",
+  "sections": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Welcome to Page Studio (Mock)",
+        "subheadline": "Build high-quality landing pages with ease.",
+        "backgroundImage": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=2070&q=80",
+        "ctaText": "Get Started",
+        "ctaUrl": "/signup"
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Ready to launch?",
+        "primaryCtaText": "Sign up",
+        "primaryCtaUrl": "/signup"
+      }
+    },
+    {
+      "id": "fa178f90-ae6e-4477-bf70-e08c643aa38e",
+      "type": "hero",
+      "props": {
+        "headline": "New Hero",
+        "subheadline": "Subtitle goes here",
+        "ctaText": "Click Me",
+        "ctaUrl": "#"
+      }
+    },
+    {
+      "id": "6385a4a5-9506-45ad-be4c-1a7e45f293df",
+      "type": "testimonial",
+      "props": {
+        "quote": "This is great!",
+        "authorArg": "John Doe"
+      }
+    },
+    {
+      "id": "a917992f-63c9-4489-9441-9bb7eee4ece6",
+      "type": "hero",
+      "props": {
+        "headline": "New Hero",
+        "subheadline": "Subtitle goes here",
+        "ctaText": "Click Me",
+        "ctaUrl": "#"
+      }
+    },
+    {
+      "id": "33bdd032-2f43-4cdf-bd2f-c7eb7e093455",
+      "type": "testimonial",
+      "props": {
+        "quote": "This is great!asdsad",
+        "authorArg": "John Doedsasdasadsdasda"
+      }
+    }
+  ]
+}

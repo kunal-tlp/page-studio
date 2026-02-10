@@ -1,0 +1,43 @@
+{
+  "pageId": "1",
+  "slug": "demo-page",
+  "title": "Demo Page",
+  "sections": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Welcome to Page Studio (Mock)",
+        "subheadline": "Build high-quality landing pages with ease.",
+        "backgroundImage": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=2070&q=80",
+        "ctaText": "Get Started",
+        "ctaUrl": "/studio/demo-page"
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Ready to launch?",
+        "primaryCtaText": "Sign up",
+        "primaryCtaUrl": "/signup"
+      }
+    },
+    {
+      "id": "b96c82a9-c627-46e9-8869-b8aa790b237d",
+      "type": "featureGrid",
+      "props": {
+        "title": "Features",
+        "features": []
+      }
+    },
+    {
+      "id": "72affc08-6491-4320-93e8-22f97110bf02",
+      "type": "featureGrid",
+      "props": {
+        "title": "Featuresdsdsdsdssd",
+        "features": []
+      }
+    }
+  ]
+}

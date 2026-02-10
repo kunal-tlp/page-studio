@@ -1,0 +1,55 @@
+{
+  "pageId": "1",
+  "slug": "demo-page",
+  "title": "Demo Page",
+  "sections": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Welcome to Page Studio (Mock)",
+        "subheadline": "Build high-quality landing pages with ease.",
+        "backgroundImage": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=2070&q=80",
+        "ctaText": "Get Started",
+        "ctaUrl": "/signup"
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Ready to launch?",
+        "primaryCtaText": "Sign up",
+        "primaryCtaUrl": "/signup"
+      }
+    },
+    {
+      "id": "7f48e0b2-18e0-4d5c-9405-e6748d21e434",
+      "type": "featureGrid",
+      "props": {
+        "title": "Features",
+        "features": []
+      }
+    },
+    {
+      "id": "f2998c96-a476-48c5-b7bd-ef0b30303c24",
+      "type": "hero",
+      "props": {
+        "headline": "New Hero",
+        "subheadline": "Subtitle goes here",
+        "ctaText": "Click Me",
+        "ctaUrl": "#"
+      }
+    },
+    {
+      "id": "3ddc1d24-dbf2-4cd0-94e0-82b0c5df07cc",
+      "type": "hero",
+      "props": {
+        "headline": "New Herosadsdsds",
+        "subheadline": "Subtitle goes heredsa",
+        "ctaText": "Click Mesdasdasad",
+        "ctaUrl": "#33434343434"
+      }
+    }
+  ]
+}
